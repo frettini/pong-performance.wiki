@@ -21,6 +21,6 @@ Here is a list of the addresses used:
 ## Receiving addresses (external to Unity):
 To send a message to unity, the address seperates left to right for paddle operations and are singular for ball operations.
 
-*control speed of ball (float : from 0.0 to 1.0) : /ball/speed
-*control left paddle pos x (float : from 0.0 to 1.0) : /paddle/left/pos/y
-*control right paddle pos x (float : from 0.0 to 1.0) : /paddle/right/pos/y
+* control speed of ball (float : from 0.0 to 1.0) : /ball/speed
+* control left paddle pos x (float : from 0.0 to 1.0) : /paddle/left/pos/y
+* control right paddle pos x (float : from 0.0 to 1.0) : /paddle/right/pos/y
