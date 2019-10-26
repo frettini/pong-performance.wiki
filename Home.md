@@ -24,3 +24,6 @@ To send a message to unity, the address seperates left to right for paddle opera
 * control speed of ball (float : from 0.0 to 1.0) : /ball/speed
 * control left paddle pos x (float : from 0.0 to 1.0) : /paddle/left/pos/y
 * control right paddle pos x (float : from 0.0 to 1.0) : /paddle/right/pos/y
+* control general slow motion (float : from 0.0 to 1.0) : /scene/slowmo
+* control ball trail effect (float : from 0.0 to 1.0) : /ball/trail/length
+* control general glitch effects (float : from 0.0 to 1.0) : /glitch/intensity ; /glitch/flip ; /glitch/color
